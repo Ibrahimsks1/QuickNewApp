@@ -5,7 +5,6 @@ import 'order_medicine.dart';
 import 'paybills.dart';
 import 'contact.dart';
 
-
 class Dashboard extends StatelessWidget {
   const Dashboard({super.key});
 

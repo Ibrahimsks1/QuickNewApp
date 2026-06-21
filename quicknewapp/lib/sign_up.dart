@@ -3,6 +3,7 @@ import 'login.dart';
 import 'dashboard.dart';  
 import 'package:firebase_auth/firebase_auth.dart'; 
 
+
 class SignUp extends StatefulWidget {
   const SignUp({super.key});
 

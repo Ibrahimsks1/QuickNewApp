@@ -4,7 +4,6 @@ import 'app_loading_page.dart';
 import 'dashboard.dart';
 import 'login.dart';
 
-
 class AuthLayout extends StatelessWidget {
   const AuthLayout({super.key, this.widgetIfNotConnected});
   final Widget? widgetIfNotConnected;
