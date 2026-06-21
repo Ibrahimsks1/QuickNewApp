@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "542434176746",
+    "project_id": "quicknewapp",
+    "storage_bucket": "quicknewapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:542434176746:android:08d83687eff401ab707193",
+        "android_client_info": {
+          "package_name": "com.example.quicknewapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCzre3GHSPaTiiM91EzRT8ccp-H7WpI_dI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
